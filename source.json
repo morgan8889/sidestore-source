@@ -1,0 +1,33 @@
+{
+  "name": "Nick's apps",
+  "identifier": "com.morgan8889.source",
+  "subtitle": "Ridgeline and Tripfold",
+  "website": "https://github.com/morgan8889/sidestore-source",
+  "iconURL": "https://raw.githubusercontent.com/morgan8889/sidestore-source/main/icons/ridgeline.png",
+  "sourceURL": "https://raw.githubusercontent.com/morgan8889/sidestore-source/main/source.json",
+  "apps": [
+    {
+      "name": "Ridgeline",
+      "bundleIdentifier": "com.morgan8889.ridgeline",
+      "developerName": "Nick Morgan",
+      "subtitle": "Training plan, readiness and Health sync",
+      "localizedDescription": "Ridgeline's iPhone app: today's verdict, the plan, widgets, the session Live Activity and Health sync.",
+      "iconURL": "https://raw.githubusercontent.com/morgan8889/sidestore-source/main/icons/ridgeline.png",
+      "tintColor": "2F6B4F",
+      "category": "health",
+      "versions": []
+    },
+    {
+      "name": "Tripfold",
+      "bundleIdentifier": "com.morgan8889.tripfold",
+      "developerName": "Nick Morgan",
+      "subtitle": "Your year of trips and time off",
+      "localizedDescription": "Tripfold's iPhone app: trips, PTO, Save to Tripfold from the share sheet, and the trip-day widgets and Live Activity.",
+      "iconURL": "https://raw.githubusercontent.com/morgan8889/sidestore-source/main/icons/tripfold.png",
+      "tintColor": "1F4E79",
+      "category": "travel",
+      "versions": []
+    }
+  ],
+  "news": []
+}
